@@ -17,6 +17,19 @@ int main(void)
     }
 
     /* TODO: score 降順、同点時は id 昇順で並べ替えて id:score を出力 */
-
+    for (int i = 0; i < n -1; i++)
+    {
+        for (int j = i + 1; j<n; j++)
+        {
+            if (arr[i].score < arr[j].score || (arr[i].score == arr[j].score && arr[i].id > arr[j].id))
+            {
+                Record temp = arr[i];
+                arr[i] = arr[j];
+                arr[j] = temp;
+            }
+        }
+    }
+        
+    for (int i = 0; i < n)
     return 0;
 }
