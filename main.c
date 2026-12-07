@@ -32,7 +32,7 @@ int main(void)
         
     for (int i = 0; i < n; i++)
     {
-        printf("%d:%d",arr[i].id,arr[i].score);
+        printf("%d:%d\n",arr[i].id,arr[i].score);
     }
     return 0;
 }
